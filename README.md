@@ -1,7 +1,7 @@
 <h1 align="center">Hello, I'm Hemanth 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F86EB&center=true&vCenter=true&width=700&lines=AI+%26+Deep+Learning%2C+leading+with+ML;Full-Stack+when+the+project+needs+it;Currently+building%3A+a+AIAutomation+System;Always+learning+beyond+the+curriculum" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F86EB&center=true&vCenter=true&width=700&lines=AI+%26+Deep+Learning%2C+leading+with+ML;Full-Stack+when+the+project+needs+it;Currently+building%3A+a+AI Automation+System;Always+learning+beyond+the+curriculum" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -71,8 +71,8 @@ I constantly learn things out of the curriculum (one certification or project at
 
 ### Get in Touch
 
-📧 [yashwanth.marella@zohomail.in](mailto:yashwanth.marella@zohomail.in) · or use the [contact form](https://yashwanthmarella.me) on my portfolio
+📧 [yashwanth.marella@zohomail.in](themanth181@gmail.com) · 
 
 ---
 
-<p align="center">Made with 💙 by Yashwanth · <a href="https://yashwanthmarella.me">Portfolio</a> · <a href="https://linkedin.com/in/yashwanth-marella">LinkedIn</a></p>
+<p align="center">Made with 💙 by Yashwanth · <a href="">Portfolio</a> · <a href="https://www.linkedin.com/in/hemanthtalluri/">LinkedIn</a></p>
