@@ -71,7 +71,7 @@ I constantly learn things out of the curriculum (one certification or project at
 
 ### Get in Touch
 
-📧 [yashwanth.marella@zohomail.in](themanth181@gmail.com) · 
+📧 [themanth181@gmail.com](themanth181@gmail.com) · 
 
 ---
 
