@@ -1,20 +1,19 @@
 <h1 align="center">Hello, I'm Hemanth 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F86EB&center=true&vCenter=true&width=700&lines=AI+%26+Deep+Learning%2C+leading+with+ML;Full-Stack+when+the+project+needs+it;Currently+building%3A+a+Network+Intrusion+Detection+System;Always+learning+beyond+the+curriculum" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=2F86EB&center=true&vCenter=true&width=700&lines=AI+%26+Deep+Learning%2C+leading+with+ML;Full-Stack+when+the+project+needs+it;Currently+building%3A+a+AIAutomation+System;Always+learning+beyond+the+curriculum" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://yashwanthmarella.me">🌐 Portfolio</a> ·
-  <a href="https://linkedin.com/in/yashwanth-marella">💼 LinkedIn</a> ·
-  <a href="https://instagram.com/its.yash.1505">📸 Instagram</a>
+  <a href="https://www.linkedin.com/in/hemanthtalluri/">💼 LinkedIn</a> ·
+  <a href="https://www.instagram.com/hex.hemanth/?hl=en">📸 Instagram</a>
 </p>
 
 ---
 
 ### About Me
 
-I'm a B.Tech student in AI & Data Science at Parul University (2024-2028). Alongside, I completed a One Year Diploma in Neural Networks & Deep Learning (CGPA 8.03, First Class with Distinction). I create things from end-to-end (model to deployed product). Looking for an AI/ML Engineer or Data Science internship/full-time role.
+I'm a B.Tech student in Computer Science Engineering at SRKIT (2024-2028). Alongside, I create things from end-to-end (model to deployed product). Looking for an AI/ML Engineer or Cyber Security Engineer internship/full-time role.
 
 I mostly work with AI/ML, but if the project needs it I am willing to take on everything from the frontend to backend to the ML part between them.
 
